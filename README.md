@@ -26,7 +26,7 @@
 
 ---
 
-### 🎯 Especializações
+### Especializações
 
 <table>
   <tr>
@@ -71,7 +71,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <div align="center">
 
