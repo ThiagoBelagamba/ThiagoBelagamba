@@ -108,33 +108,3 @@
 ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032)
 
 </div>
-
----
-
-### 🚀 Projetos em Destaque
-
-| Projeto | Descrição Rápida | Stack Principal |
-| :--- | :--- | :--- |
-| **🛡️ TraceGuard** | Plataforma self-hosted de observabilidade APM e segurança híbrida RASP com detecção semântica de *prompt injection* e vazamento de dados via BERT. | `Node.js` `Fastify` `OpenTelemetry` `NLP/BERT` |
-| **🌱 ChronoGEE ($N_2O$)** | Pipeline de previsão de emissões agrícolas de $N_2O$ com reconciliação hierárquica (MinT), DTW e modelagem preditiva. | `Python` `LightGBM` `N-HiTS` `Data Science` |
-| **💼 Emprego Franca** | Portal de empregos de alta performance com SEO dinâmico (Google for Jobs), assinaturas recorrentes e prospecção automatizada. | `Next.js` `NestJS` `Prisma` `BullMQ` `Redis` |
-| **🔔 Push Rápido** | Motor autoral self-hosted de notificações Web Push multiplataforma (Windows, Android e macOS). | `Node.js` `TypeScript` `Web Push` `Docker` |
-| **⚡ Disparo Rápido** | SaaS e extensão Chrome para automação de atendimento e mensageria corporativa (produto desenvolvido e vendido). | `TypeScript` `Chrome API` `Node.js` `PostgreSQL` |
-| **🏛️ Ecossistema Instituto Raah** | Plataforma web, área de membros, CMS administrativo, checkout parcelado e emissão automatizada de NF-e. | `Next.js` `NestJS` `BullMQ` `Asaas` `Bling v3` |
-| **💸 Sistema Anti-Calote** | Plataforma full-stack de régua de cobrança e faturamento automatizado integrado a gateways financeiros e WhatsApp. | `Node.js` `Express` `Knex` `Next.js` `Redis` |
-
----
-
-### 📊 Métricas & Atividade
-
-<div align="center">
-  <!-- Snake Animation (requer GitHub Action configurada no repo) -->
-  <img src="https://raw.githubusercontent.com/thiagobelagamba/thiagobelagamba/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
-
-<br />
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=thiagobelagamba&show_icons=true&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&hide_border=false" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagobelagamba&layout=compact&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&text_color=CBD5E1&hide_border=false" />
-</div>
