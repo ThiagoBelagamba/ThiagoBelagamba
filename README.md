@@ -1,194 +1,140 @@
-# Olá, eu sou Thiago Belagamba Bueno 👋
+<div align="center">
+  <!-- Header Animado Minimalista -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Thiago+Belagamba+Bueno;Full-Stack+Software+Engineer;Backend+Architecture+%26+Observability;AI+Pipelines+%26+Workflow+Automation" alt="Typing SVG" />
+  </a>
 
-**Desenvolvedor Full-Stack** · **Estudante de Ciência da Computação** (8º semestre)
+  <p align="center">
+    <img src="https://img.shields.io/badge/Computer_Science-B.Sc._Graduate-0F172A?style=for-the-badge&logo=graduation-cap&logoColor=38BDF8" />
+    <img src="https://img.shields.io/badge/Full--Stack_%26_DevOps-Systems_Analyst-0F172A?style=for-the-badge&logo=linux&logoColor=38BDF8" />
+    <img src="https://img.shields.io/badge/Location-Franca%2C_SP-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" />
+  </p>
 
-Construo produtos SaaS **self-hosted** de ponta a ponta — APIs hexagonais, frontends React/Next.js, workers assíncronos e infraestrutura Docker. Foco em **automação de backend**, **segurança de APIs**, **web scraping** e **DevOps**.
-
-[English version below](#-hi-im-thiago-belagamba-bueno-)
-
----
-
-## Sobre mim
-
-Desenvolvedor solo responsável por **três linhas de produto** sob o ecossistema [Publix IA](https://publix.ia.br): **Disparo Rápido**, **Lead Rápido** e **Push Rápido** — da API ao site, passando por CRM, extensão Chrome e painéis administrativos.
-
-Mentalidade **security-first**: JWT com controle de sessões, rate limiting, device fingerprinting, score de risco e RASP. Prefiro **PostgreSQL local**, **Docker** e **workers em background** em vez de dependência de BaaS.
-
----
-
-## Stack tecnológica
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
-
-| Área | Tecnologias |
-|------|-------------|
-| **Backend** | Express, Fastify, Inversify (DI), arquitetura hexagonal, OpenTelemetry |
-| **Frontend** | React, Vite, Next.js, Tailwind, shadcn/ui, TanStack Query |
-| **Dados** | PostgreSQL, Knex/Prisma, Redis, Supabase |
-| **Async** | RabbitMQ, workers dedicados, jobs de reconciliação |
-| **Pagamentos** | Asaas (assinaturas, PIX automático, webhooks) |
-| **Infra** | Docker, Portainer, Netlify, n8n |
-| **Extensões** | Chrome MV3, @wppconnect/wa-js |
-| **Docs** | LaTeX / LuaLaTeX (Overleaf), Swagger |
+  <!-- Links Rápidos -->
+  <p align="center">
+    <a href="https://linkedin.com/in/thiagobelagamba">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="mailto:contato@thiagobelagamba.com.br">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+    </a>
+    <a href="https://github.com/thiagobelagamba">
+      <img src="https://komarev.com/ghpvc/?username=thiagobelagamba&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" />
+    </a>
+  </p>
+</div>
 
 ---
 
-## Produtos que construí
+### 🎯 Especializações
 
-### Disparo Rápido — Automação WhatsApp
-> [disparorapido.com.br](https://disparorapido.com.br) · Ecossistema completo
-
-| Componente | Descrição |
-|------------|-----------|
-| **API** | Backend hexagonal com billing Asaas, webhooks, alocação de leads mensais, jobs de reconciliação e OpenTelemetry |
-| **CRM** | Console multi-tenant: campanhas, funil, assinaturas, créditos, afiliados, lead-agent com IA |
-| **Extensão Chrome** | Disparo em massa no WhatsApp Web — auth JWT, LID resolution, rate limiting e anti-ban |
-| **Site** | Landing pages, checkout, funis de afiliados e SEO agent-first |
-
----
-
-### Lead Rápido — Geração de Leads B2B
-> Plataforma comercial de venda de listas empresariais
-
-| Componente | Descrição |
-|------------|-----------|
-| **API** | Catálogo público, cotação, checkout Asaas e API interna de alocação de leads |
-| **Site** | Catálogo com filtros por estado/segmento, checkout in-page e blog MDX |
-
----
-
-### Push Rápido — Notificações Web Push
-> Plataforma self-hosted de push notifications
-
-| Componente | Descrição |
-|------------|-----------|
-| **API + Worker** | Monorepo Fastify com filas RabbitMQ, SDK embeddable e dispatch throttled |
-| **Admin** | Dashboard Next.js para sites, inscrições e campanhas |
-
----
-
-### TraceGuard — Observabilidade & Segurança *(TCC)*
-> Plataforma APM com tracing distribuído, alertas e RASP
-
-- Ingestão de telemetria com `AsyncLocalStorage` e dashboard em tempo real via WebSocket
-- Middleware RASP: detecção de bots, rate limiting e bloqueio de scans sequenciais
-- Monorepo pnpm: backend, dashboard, SDK embeddable e módulo de uptime monitoring
-
----
-
-### Projetos para clientes
-
-| Projeto | Stack | Destaque |
-|---------|-------|----------|
-| **JECON Consórcios** | Next.js 15, App Router | Simulador de consórcio, captura de leads e webhook de abandono (n8n) |
-| **Publix IA** | React, Vite | Landing institucional com animações e formulário de propostas |
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <br />
+      <img src="https://skillicons.dev/icons?i=nodejs,ts,nestjs" height="36" />
+      <br />
+      <b>Backend & APIs</b>
+      <br />
+      <sub>Arquitetura escalável, filas, microsserviços e integrações financeiras/fiscais.</sub>
+      <br /><br />
+    </td>
+    <td align="center" width="25%">
+      <br />
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="36" />
+      <br />
+      <b>Frontend Moderno</b>
+      <br />
+      <sub>Interfaces limpas (Bento UI / Flat), SSR, SEO técnico e alta performance.</sub>
+      <br /><br />
+    </td>
+    <td align="center" width="25%">
+      <br />
+      <img src="https://skillicons.dev/icons?i=docker,linux,postgres" height="36" />
+      <br />
+      <b>Infra & Observabilidade</b>
+      <br />
+      <sub>Self-hosting, Docker Swarm/Compose, Traefik, OpenTelemetry e APM.</sub>
+      <br /><br />
+    </td>
+    <td align="center" width="25%">
+      <br />
+      <img src="https://skillicons.dev/icons?i=py,bots,redis" height="36" />
+      <br />
+      <b>IA & Automação</b>
+      <br />
+      <sub>Agentes conversacionais, pipelines n8n, RAG/NLP e modelos preditivos.</sub>
+      <br /><br />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## O que isso demonstra
+### 🛠️ Tech Stack
 
-- **Full-stack solo**: da modelagem SQL ao deploy em produção
-- **Arquitetura limpa**: hexagonal com DI, feature-based modules, separação API/worker
-- **Monetização real**: assinaturas, créditos, afiliados, marketplace e venda direta de leads
-- **Segurança aplicada**: sessões, fingerprinting, rate limiting, score de risco e RASP
-- **Automação em escala**: webhooks, jobs de background, dispatch em massa e push campaigns
+<div align="center">
+
+**Linguagens & Core**  
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB)
+![C++](https://img.shields.io/badge/C++-0F172A?style=flat-square&logo=cplusplus&logoColor=00599C)
+![PHP](https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=777BB4)
+
+**Backend, Filas & Dados**  
+![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933)
+![NestJS](https://img.shields.io/badge/NestJS-0F172A?style=flat-square&logo=nestjs&logoColor=E0234E)
+![Fastify](https://img.shields.io/badge/Fastify-0F172A?style=flat-square&logo=fastify&logoColor=white)
+![Express](https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![Prisma](https://img.shields.io/badge/Prisma-0F172A?style=flat-square&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-0F172A?style=flat-square&logo=redis&logoColor=DC382D)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-0F172A?style=flat-square&logo=rabbitmq&logoColor=FF6600)
+
+**Frontend**  
+![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite&logoColor=646CFF)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+**DevOps, Cloud & Automação**  
+![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=FCC624)
+![Traefik](https://img.shields.io/badge/Traefik-0F172A?style=flat-square&logo=traefikproxy&logoColor=24A1C1)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0F172A?style=flat-square&logo=cloudflare&logoColor=F38020)
+![n8n](https://img.shields.io/badge/n8n-0F172A?style=flat-square&logo=n8n&logoColor=EA4B71)
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032)
+
+</div>
 
 ---
 
-## Princípios de arquitetura
+### 🚀 Projetos em Destaque
 
-| Princípio | Abordagem |
-|-----------|-----------|
-| **Autonomia** | Self-hosted, containerizado, controle total da infra |
-| **Segurança** | JWT, rate limiting, device licensing, RASP e métricas de risco |
-| **Eficiência** | SQL otimizado, filas assíncronas e workers para carga pesada |
-| **Colaboração** | Código tipado, documentado e pronto para revisão em equipe |
-
----
-
-## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-belagamba-bueno/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ThiagoBelagamba)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:thiagobelagambacontato@gmail.com)
+| Projeto | Descrição Rápida | Stack Principal |
+| :--- | :--- | :--- |
+| **🛡️ TraceGuard** | Plataforma self-hosted de observabilidade APM e segurança híbrida RASP com detecção semântica de *prompt injection* e vazamento de dados via BERT. | `Node.js` `Fastify` `OpenTelemetry` `NLP/BERT` |
+| **🌱 ChronoGEE ($N_2O$)** | Pipeline de previsão de emissões agrícolas de $N_2O$ com reconciliação hierárquica (MinT), DTW e modelagem preditiva. | `Python` `LightGBM` `N-HiTS` `Data Science` |
+| **💼 Emprego Franca** | Portal de empregos de alta performance com SEO dinâmico (Google for Jobs), assinaturas recorrentes e prospecção automatizada. | `Next.js` `NestJS` `Prisma` `BullMQ` `Redis` |
+| **🔔 Push Rápido** | Motor autoral self-hosted de notificações Web Push multiplataforma (Windows, Android e macOS). | `Node.js` `TypeScript` `Web Push` `Docker` |
+| **⚡ Disparo Rápido** | SaaS e extensão Chrome para automação de atendimento e mensageria corporativa (produto desenvolvido e vendido). | `TypeScript` `Chrome API` `Node.js` `PostgreSQL` |
+| **🏛️ Ecossistema Instituto Raah** | Plataforma web, área de membros, CMS administrativo, checkout parcelado e emissão automatizada de NF-e. | `Next.js` `NestJS` `BullMQ` `Asaas` `Bling v3` |
+| **💸 Sistema Anti-Calote** | Plataforma full-stack de régua de cobrança e faturamento automatizado integrado a gateways financeiros e WhatsApp. | `Node.js` `Express` `Knex` `Next.js` `Redis` |
 
 ---
+
+### 📊 Métricas & Atividade
+
+<div align="center">
+  <!-- Snake Animation (requer GitHub Action configurada no repo) -->
+  <img src="https://raw.githubusercontent.com/thiagobelagamba/thiagobelagamba/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
 
 <br />
 
-# 👋 Hi, I'm Thiago Belagamba Bueno
-
-**Full-Stack Developer (Remote)** · **Computer Science Student** (7th semester)
-
-I build **self-hosted SaaS products** end-to-end — hexagonal APIs, React/Next.js frontends, async workers, and Docker infrastructure. Focused on **backend automation**, **API security**, **web scraping**, and **DevOps**.
-
-[Versão em português acima](#-olá-eu-sou-thiago-belagamba-bueno-)
-
----
-
-## About me
-
-Solo developer behind **three product lines** under the [Publix IA](https://publix.ia.br) ecosystem: **Disparo Rápido**, **Lead Rápido**, and **Push Rápido** — from API to marketing site, CRM, Chrome extension, and admin dashboards.
-
-**Security-first** mindset: JWT session control, rate limiting, device fingerprinting, risk scoring, and RASP. I prefer **local PostgreSQL**, **Docker**, and **background workers** over BaaS dependencies.
-
----
-
-## Tech stack
-
-| Area | Technologies |
-|------|-------------|
-| **Backend** | Express, Fastify, Inversify (DI), hexagonal architecture, OpenTelemetry |
-| **Frontend** | React, Vite, Next.js, Tailwind, shadcn/ui, TanStack Query |
-| **Data** | PostgreSQL, Knex/Prisma, Redis, Supabase |
-| **Async** | RabbitMQ, dedicated workers, reconciliation jobs |
-| **Payments** | Asaas (subscriptions, automatic PIX, webhooks) |
-| **Infra** | Docker, Portainer, Netlify, n8n |
-| **Extensions** | Chrome MV3, @wppconnect/wa-js |
-
----
-
-## Products I built
-
-### Disparo Rápido — WhatsApp Automation
-Full ecosystem: hexagonal API with Asaas billing, multi-tenant CRM, Chrome extension for bulk messaging, and conversion-focused marketing site.
-
-### Lead Rápido — B2B Lead Generation
-Commercial lead sales platform with public catalog API, in-page checkout, and internal lead allocation — also my graduation thesis.
-
-### Push Rápido — Web Push Notifications
-Self-hosted push platform with Fastify API, RabbitMQ workers, embeddable SDK, and Next.js admin dashboard.
-
-### TraceGuard — Observability & Security *(Capstone)*
-APM platform with distributed tracing, real-time WebSocket dashboard, alert fatigue mitigation, and RASP middleware.
-
-### Client projects
-**JECON Consórcios** (Next.js consortium simulator + lead capture) · **Publix IA** (institutional landing page)
-
----
-
-## What this demonstrates
-
-- **Solo full-stack**: from SQL modeling to production deployment
-- **Clean architecture**: hexagonal with DI, feature modules, API/worker separation
-- **Real monetization**: subscriptions, credits, affiliates, marketplace, direct lead sales
-- **Applied security**: sessions, fingerprinting, rate limiting, risk scoring, RASP
-- **Automation at scale**: webhooks, background jobs, bulk dispatch, push campaigns
-
----
-
-## Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-belagamba-bueno/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ThiagoBelagamba)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:thiagobelagambacontato@gmail.com)
-
----
-
-<sub>Last updated: July 2026</sub>
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=thiagobelagamba&show_icons=true&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&hide_border=false" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagobelagamba&layout=compact&theme=tokyonight&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&text_color=CBD5E1&hide_border=false" />
+</div>
